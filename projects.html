@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <title>My Projects</title>
+    <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <section class="top">
+            <h1>My Projects</h1>
+        </section>
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section class="filter">
+                <label for="filter">Filter:</label>
+                <select id="filter">
+                    <option value="all">All Projects</option>
+                    <option value="game">Games</option>
+                    <option value="app">Applications</option>
+                    <option value="school">School Projects</option>
+                </select>
+            </section>
+            <section class="projects">
+                <a href="https://r-snow.itch.io/group-project-part-1
+" class="projectLink" data-filter="game school">
+                    <div class="card">
+                        <img src="pictures/survivor.png">
+                        <h2>CMPT306 Game Project</h2>
+                        <p>
+                            A Vampire Survivors mock game using 
+                            Godot game engine. My work included enemy sprite
+                            functionality collisions and physics. This project was
+                            done with a group.
+                        </p>
+                    </div>
+                </a>
+
+                <a href="gameProject.html" class="projectLink" data-filter="game">
+                    <div class="card">
+                        <img src="pictures/thumbnail.png">
+                        <h2>Personal Project</h2>
+                        <p>
+                            Working on a top down, turn based RPG in Godot Game Engine,
+                            Currently in development.
+                        </p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="game">
+                    <div class="card">
+                        <img src="pictures/dangrafart-sword-7324004_1920.jpg">
+                        <h2>Samurai</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="app">
+                    <div class="card">
+                        <img src="pictures/200degrees-calendar-1763587_1920.png">
+                        <h2>Calender App</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="game">
+                    <div class="card">
+                        <img src="pictures/martinophuc-alps-8847406_1920.jpg">
+                        <h2>Adventure</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="game">
+                    <div class="card">
+                        <img src="pictures/thaliesin-drank-1249050_1920.jpg">
+                        <h2>Magic potion</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="game">
+                    <div class="card">
+                        <img src="pictures/dangrafart-sword-7324004_1920.jpg">
+                        <h2>Samurai</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="app">
+                    <div class="card">
+                        <img src="pictures/stux-calculator-3822923_1920.jpg">
+                        <h2>Calculator App</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="game">
+                    <div class="card">
+                        <img src="pictures/martinophuc-alps-8847406_1920.jpg">
+                        <h2>Adventure</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="app">
+                    <div class="card">
+                        <img src="pictures/200degrees-calendar-1763587_1920.png">
+                        <h2>Calendor App</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="game">
+                    <div class="card">
+                        <img src="pictures/thaliesin-drank-1249050_1920.jpg">
+                        <h2>Magic Potion</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+                <a href="#" class="projectLink" data-filter="app">
+                    <div class="card">
+                        <img src="pictures/stux-calculator-3822923_1920.jpg">
+                        <h2>Calculator App</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing 
+                            elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+                    </div>
+                </a>
+            </section>
+        </main>
+        <script src="projects.js"></script>
+    </body>
+</html>

@@ -1,0 +1,48 @@
+.resumeTop {
+    padding: 60px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    background-image: linear-gradient(
+        rgba(90, 15, 200, 0.5),
+        rgba(90, 15, 200, 0.5)
+    ),
+    url("pictures/infimoo-gamepad-6404354_1920.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    border-bottom: 5px solid #0FC85A;
+}
+
+.backButton {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 10px;
+    height: 10px;
+    border-left: 5px solid #0FC85A;
+    border-bottom: 5px solid #0FC85A;
+    transform: rotate(45deg);
+    transition: 0.3s; 
+}
+
+.backButton:hover {
+    transform: rotate(-315deg) scale(1.2);
+}
+
+.resumeTop a,
+.resumeContent a {
+    color: white;
+}
+
+.resumeTop a:hover {
+    color: #0FC85A;
+}
+
+.resumeContent a:hover {
+    color: #5A0FC8;
+}
