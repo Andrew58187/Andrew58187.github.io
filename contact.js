@@ -21,7 +21,7 @@ document.getElementById("contactForm").addEventListener("submit", function(event
     }
 
     let email_pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!email_pattern.test(email_input.value)) {
+    if (!email_pattern.test(email_input.value.trim())) {
         email_error.innerText = "Please enter a valid email address.";
         valid = false;
     }
