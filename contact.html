@@ -19,7 +19,8 @@
         </nav>
         <section class="form">
             <h2>please fill information</h2>
-            <form id="contactForm" class="contact-form">
+            <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="902a27d8-4f03-45f8-9506-70b42ec96098">
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name">
                 <span class="error" id="name-error"></span>

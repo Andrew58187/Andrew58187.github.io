@@ -1,4 +1,4 @@
-document.getElementById("contactForm").addEventListener("submit", function(event) {
+document.getElementById("contactForm").addEventListener("submit", async function(event) {
     event.preventDefault();
 
     let valid = true;
@@ -32,7 +32,24 @@ document.getElementById("contactForm").addEventListener("submit", function(event
     }
 
     if (valid) {
-        alert("Message sent");
-        document.getElementById("contactForm").reset();
+        const form = document.getElementById("contactForm");
+        const formData = new FormData(form);
+
+        try {
+            const response = await fetch("https://api.web3forms.com/submit", {
+                method: "POST",
+                body: formData
+            });
+            const result = await response.json();
+
+            if (result.success) {
+                alert("Form submitted successfully!");
+                form.reset();
+            } else {
+                alert("Form submission failed. Please try again.");
+            }
+        } catch (error) {
+            alert("An error occurred while submitting the form. Please try again.");
+        }
     }
-})
+});
