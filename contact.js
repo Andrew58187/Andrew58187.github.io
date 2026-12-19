@@ -33,7 +33,12 @@ document.getElementById("contactForm").addEventListener("submit", async function
 
     if (valid) {
         const form = document.getElementById("contactForm");
+        const submitBtn = document.getElementById("submit");
+        const originalText = submitBtn.value;
         const formData = new FormData(form);
+
+        submitBtn.disabled = true;
+        submitBtn.value = "Sending...";
 
         try {
             const response = await fetch("https://api.web3forms.com/submit", {
@@ -50,6 +55,9 @@ document.getElementById("contactForm").addEventListener("submit", async function
             }
         } catch (error) {
             alert("An error occurred while submitting the form. Please try again.");
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.value = originalText;
         }
     }
 });
