@@ -26,6 +26,7 @@ function changeSlide() {
     document.getElementById("slide").src = images[current];
     document.getElementById("slideLink").href = links[current];
     document.getElementById("slide").alt = prompts[current];
+    resetTimer();
 }
 
 function previousSlide() {
@@ -38,6 +39,7 @@ function previousSlide() {
     document.getElementById("slide").src = images[current];
     document.getElementById("slideLink").href = links[current];
     document.getElementById("slide").alt = prompts[current];
+    resetTimer();
 }
 
 function resetTimer() {
